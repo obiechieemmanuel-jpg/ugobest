@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+<title>this is my first website</title>
+<link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+    <h1>Ugobest Phone Plug</h1>
+    <p>Your Trusted Phone & Laptop Store in Ibusa and Beyond</p>
+    <p>About Us</p>
+    <p>We sell brand-new and UK-used smartphones, laptops, and phone accessories from top global brands. We also offer professional phone and laptop repairs, secure device swaps, and reliable nationwide delivery.</p>
+    <div>
+      <a href="phones.html" class="btn primary-btn">
+  View Phones
+</a>
+        <div>
+    <a href="https://wa.me/2348162754991" target="_blank" class="btn whatsapp-btn">
+  Chat on WhatsApp
+</a>
+    </div>
+        <h2>WHY CHOOSE US</h2>
+        <ul>
+            <li>✔ Operating since 2017</li>
+            <li>✔ Original & quality devices</li>
+            <li>✔ Brand-new and UK-used phones</li>
+            <li>✔ Customer-friendly service</li>
+            <li>✔ Fast delivery (Ibusa & Nationwide)</li>
+            <li>✔ Trusted by hundreds of customers</li>
+            </ul>
+            <p>Motto: Customer satisfaction is our priority.</p>
+            <p>Explore our wide range of smartphones from leading global brands. All devices are tested, verified, and priced competitively.</p>
+            <div>
+           <label for="products">select phone Brand:</label>
+
+<select id="products" onchange="showProduct()">
+  <option value="">-- Select Brand --</option>
+  <option value="apple">apple</option>
+  <option value="samsung">samsungs</option>
+  <option value="googlepixel">googlepixel</option>
+  <option value="tecno">tecno</option>
+    <option value="oppo">oppo</option>
+    <option value="vivo">vivo</option>
+    <option value="huawei">huawei</option>
+    <option value="oneplus">oneplus</option>
+</select>
+            </div>
+            <div id="product-display">
+  <img id="iphones" src="iphone.png" class="product-img ">
+  <!-- Samsung category image -->
+  <img id="samsungs" src="samsung.png" class="product-img ">
+  <!-- Google Pixel category image -->
+  <img id="googlepixel" src="googlepixel.png" class="product-img ">
+  <!-- Tecno category image -->
+  <img id="tecno" src="tecno.png" class="product-img ">
+  <!-- Oppo category image -->
+  <img id="oppo" src="oppo.png" class="product-img ">
+  <!-- Vivo category image -->
+  <img id="vivo" src="vivo.png" class="product-img ">
+  <!-- Huawei category image -->
+  <img id="huawei" src="huawei.png" class="product-img ">
+  <!-- OnePlus category image -->
+  <img id="oneplus" src="oneplus.png" class="product-img ">
+            </div>
+            
+  <!-- apple  -->
+   <div id="iphone-models" class="product-models">
+    <h3>select apple Model</h3>
+    
+    <div class="model-card">
+      <img src="iphone13pro.png" alt="iPhone 13 Pro">
+      <p>iPhone 13 Pro</p>
+      <p>Price: 256GB #485,000</p>
+       <p>Price: 512GB #570,000</p>
+      <button type="button" onclick="addToCart('iPhone 13 Pro', )">Add to Cart</button>
+      </div>
+      <div class="model-card">
+      <img src="iphone17pro.png" alt="iPhone 17 Pro">
+      <p>iPhone 17 Pro</p>
+      <p>Price: 256GB #970,000</p>
+       <p>Price: 512GB #1,560,000</p>
+      <button onclick="addToCart('iPhone 17 Pro')">Add to Cart</button>
+      </div>
+      <div class="model-card">
+    <img src="macbook5.png" alt="M3 MacBook Air">
+    <p>M3 MacBook Air</p>
+    <p>Price: 256GB #1,600,000</p>
+       <p>Price: 512GB #2,400,000</p>
+    <button type="button" onclick="addToCart('M3 MacBook Air')">Add to cart</button>
+    </div>
+     <div class="model-card">
+    <img src="macbook6.png" alt="Macbook Pro 16-inch ">
+    <p>Macbook Pro 16-inch </p>
+    <p>Price: 256GB #1,800,000</p>
+       <p>Price: 512GB #2,900,000</p>
+    <button type="button" onclick="addToCart('Macbook Pro 16-inch ')">Add to cart</button>
+    </div>
+    <div class="model-card">
+      <img src="Apple-Watch-series8.png" alt="Apple Watch Series 8">
+      <p>Apple Watch Series 8</p>
+      <p>Price: 41mm #485,000</p>
+       <p>Price: 45mm #530,000</p>
+      <button type="button" onclick="addToCart('Apple Watch Series 8', )">Add to Cart</button>
+      </div>
+      <div class="model-card">
+      <img src="apple-series-10.png" alt="Apple Watch Series 10">
+      <p>Apple Watch Series 10</p>
+      <p>Price: 41mm #515,000</p>
+       <p>Price: 45mm #650,000</p>
+      <button type="button" onclick="addToCart('Apple Watch Series 10', )">Add to Cart</button>
+      </div>
+      
+      <!-- samsung  -->
+       <div id="samsung-models" class="product-models">
+    <h3>select Samsung Model</h3>
+
+    <div class="model-card">
+      <img src="samsung-galaxy-S25.png" alt="Samsung samsung-galaxy-S25">
+      <p>samsung-galaxy-S25</p>
+    <p>Price: 256GB #970,000</p>
+       <p>Price: 512GB #1,560,000</p>
+      <button onclick="addToCart('samsung-galaxy-S25')">Add to Cart</button>
+      </div>
+      <div class="model-card">
+      <img src="samsungS23.png" alt="Samsung Galaxy S23">
+      <p>Samsung Galaxy S23</p>
+      <p>Price: 256GB #350,000</p>
+       <p>Price: 512GB #440,000</p>
+      <button onclick="addToCart('Samsung Galaxy S23')">Add to Cart</button>
+      </div>
+      <!-- tecno -->
+      <div id="tecno-models" class="product-models">
+  <h3>Select Tecno Model</h3>
+
+  <div class="model-card">
+    <img src="tecnospark10.png" alt="Tecno Spark 10">
+    <p>Tecno Spark 10</p>
+    <p>Price: 256GB #130,000</p>
+       <p>Price: 512GB #260,000</p>
+    <button type="button" onclick="addToCart('Tecno Spark 10', )">Add to Cart</button>
+  </div>
+
+  <div class="model-card">
+    <img src="tecno-canon-20.png" alt="Tecno Camon 20">
+    <p>Tecno Camon 20</p>
+   <p>Price: 256GB #210,000</p>
+       <p>Price: 512GB #295,000</p>
+    <button type="button" onclick="addToCart('Tecno Camon 20', )">Add to Cart</button>
+  </div>
+
+  <div class="model-card">
+    <img src="tecno-phantom-x2.png" alt="Tecno Phantom X2">
+    <p>Tecno Phantom X2</p>
+   <p>Price: 256GB #385,000</p>
+       <p>Price: 512GB #5000,000</p>
+    <button type="button" onclick="addToCart('Tecno Phantom X2',) ">Add to Cart</button>
+  </div>
+  <div>
+    <p>🎉 Upgrade Your Phone Today with Ugobest Phone Plug!
+Enjoy premium brand-new and UK-used smartphones at unbeatable prices.
+Get original chargers, screen guards, and batteries with every purchase.
+We’ve been trusted by customers since 2017, with fast and secure nationwide delivery.
+Limited stock available — shop now and upgrade with confidence!</p>
+    </div>
+
+      <!-- CART SECTION -->
+<section id="cart">
+  <h2>🛒 Cart</h2>
+  <ul id="cart-items"></ul>
+  <p><strong>Total:</strong> <span id="cart-total">₦0</span></p>
+  </section>
+  
+  <button class="btn primary-btn" onclick="goToCheckout()"></button>
+
+  <a href="checkout.html" class="btn primary-btn">Checkout</a>
+</section>
+  <div>
+  <a href="page2.html">Next Page
+   <p> <a href="page3.html">Go to Accessories</a></p>
+     </a>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+    
